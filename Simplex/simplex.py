@@ -1,7 +1,3 @@
-# =======================================
-# Leitura da matriz 
-# =======================================
-
 import re
 
 def ler_entrada(caminho_arquivo):
