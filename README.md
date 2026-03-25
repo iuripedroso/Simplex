@@ -1,0 +1,1 @@
+⌘ Implementação do algoritmo Simplex em Python, incluindo o método de Duas Fases, para resolução eficiente de problemas de programação linear. O projeto destaca técnicas de otimização, manipulação de restrições e execução passo a passo do processo, sendo ideal para estudo e experimentação em Pesquisa Operacional.
